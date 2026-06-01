@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1780282680" />
+    <testcase name="test_adc_sine" classname="test_adc" file="/mnt/c/Users/NEAL/VLSI_PORTFOLIO/mixed_signal_adc/test_adc.py" lineno="7" time="0.46228480339050293" sim_time_ns="40980.0" ratio_time="88646.65180305143" />
+  </testsuite>
+</testsuites>
